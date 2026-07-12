@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tim-m-83.github.io/WordPress-und-WooCommerce-Fehler-Assistent/sitemap.xml
